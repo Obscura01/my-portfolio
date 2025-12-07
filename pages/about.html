@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обо мне | Kalantarov</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">Kalantarov</a>
+            <div class="nav-links">
+                <a href="../index.html">Главная</a>
+                <a href="services.html">Услуги</a>
+                <a href="about.html" class="active">Обо мне</a>
+                <a href="contact.html">Контакты</a>
+            </div>
+            <button id="authButton" class="auth-btn">Войти</button>
+            <div class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="about-page">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h1>Артем Калантаров</h1>
+                    <p class="tagline">Разработчик & 3D-художник</p>
+                    
+                    <div class="about-section">
+                        <h2><i class="fas fa-rocket"></i> Мой подход</h2>
+                        <p>Я верю, что лучшие цифровые продукты рождаются на стыке технологий, дизайна и понимания пользователя. Каждый проект для меня — это не просто задача, а возможность создать что-то уникальное и функциональное.</p>
+                    </div>
+                    
+                    <div class="about-section">
+                        <h2><i class="fas fa-cogs"></i> Технологии</h2>
+                        <p>Работаю с современным стеком технологий: Unreal Engine 5, Swift, Python, JavaScript, React, Three.js, Blender. Постоянно изучаю новые инструменты и подходы.</p>
+                    </div>
+                    
+                    <div class="about-section">
+                        <h2><i class="fas fa-bullseye"></i> Философия работы</h2>
+                        <ul>
+                            <li><strong>Качество > количество</strong> — внимание к деталям в каждом проекте</li>
+                            <li><strong>Прозрачность</strong> — честные сроки и регулярная коммуникация</li>
+                            <li><strong>Гибкость</strong> — готовность адаптироваться под потребности клиента</li>
+                            <li><strong>Современность</strong> — использование актуальных технологий и подходов</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="about-sidebar">
+                    <div class="sidebar-card">
+                        <h3>Стек технологий</h3>
+                        <div class="tech-tags">
+                            <span>Unreal Engine 5</span>
+                            <span>Swift/SwiftUI</span>
+                            <span>Python</span>
+                            <span>JavaScript</span>
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>Blender</span>
+                            <span>Three.js</span>
+                            <span>Figma</span>
+                            <span>Git</span>
+                        </div>
+                    </div>
+                    
+                    <div class="sidebar-card">
+                        <h3>Принципы</h3>
+                        <div class="principles">
+                            <div class="principle">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Чистый код</span>
+                            </div>
+                            <div class="principle">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Адаптивный дизайн</span>
+                            </div>
+                            <div class="principle">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Оптимизация</span>
+                            </div>
+                            <div class="principle">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Безопасность</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Kalantarov. Все права защищены.</p>
+            <p>Работаю с любовью к деталям</p>
+        </div>
+    </footer>
+
+    <style>
+        .about-page {
+            padding: 4rem 0;
+        }
+        
+        .about-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 3rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .about-text h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            color: var(--burgundy);
+            margin-bottom: 2rem;
+            font-weight: 500;
+        }
+        
+        .about-section {
+            margin-bottom: 2.5rem;
+        }
+        
+        .about-section h2 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .about-section p {
+            color: var(--text-light);
+            line-height: 1.7;
+        }
+        
+        .about-section ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .about-section li {
+            margin-bottom: 0.8rem;
+            padding-left: 1.5rem;
+            position: relative;
+            color: var(--text-light);
+        }
+        
+        .about-section li:before {
+            content: "•";
+            color: var(--burgundy);
+            position: absolute;
+            left: 0;
+            font-size: 1.2rem;
+        }
+        
+        .sidebar-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 2px;
+            box-shadow: var(--card-shadow);
+            margin-bottom: 1.5rem;
+        }
+        
+        .sidebar-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+        
+        .tech-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+        
+        .tech-tags span {
+            background: rgba(139, 30, 63, 0.1);
+            color: var(--burgundy);
+            padding: 0.3rem 0.8rem;
+            border-radius: 2px;
+            font-size: 0.9rem;
+        }
+        
+        .principles {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+        
+        .principle {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .principle i {
+            color: var(--burgundy);
+        }
+        
+        @media (max-width: 768px) {
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
+    <script src="../auth.js"></script>
+    <script src="../script.js"></script>
+</body>
+</html>

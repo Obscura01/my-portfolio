@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты | Kalantarov</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">Kalantarov</a>
+            <div class="nav-links">
+                <a href="../index.html">Главная</a>
+                <a href="services.html">Услуги</a>
+                <a href="about.html">Обо мне</a>
+                <a href="contact.html" class="active">Контакты</a>
+            </div>
+            <button id="authButton" class="auth-btn">Войти</button>
+            <div class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="contact-page">
+        <div class="container">
+            <h1>Связаться со мной</h1>
+            <p class="page-description">Есть проект? Давайте обсудим! Заполните форму или напишите напрямую на почту.</p>
+            
+            <div class="contact-grid">
+                <!-- Форма обратной связи -->
+                <div class="contact-form-container">
+                    <h2><i class="fas fa-envelope"></i> Написать сообщение</h2>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Ваше имя *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Тема</label>
+                            <input type="text" id="subject" name="subject">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Сообщение *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-paper-plane"></i> Отправить сообщение
+                        </button>
+                        
+                        <div id="formMessage" class="form-message"></div>
+                    </form>
+                </div>
+                
+                <!-- Информация для связи -->
+                <div class="contact-info">
+                    <h2><i class="fas fa-address-card"></i> Контактная информация</h2>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <a href="mailto:Kalantarov3343@gmail.com">Kalantarov3343@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-sign-in-alt"></i>
+                        <div>
+                            <h3>Авторизация</h3>
+                            <p>Войдите для доступа к дополнительным материалам и обсуждению проектов</p>
+                            <div id="userStatus">
+                                <p>Вы не авторизованы</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Время ответа</h3>
+                            <p>Обычно отвечаю в течение 24 часов в рабочие дни</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Kalantarov. Все права защищены.</p>
+            <p>Работаю с любовью к деталям</p>
+        </div>
+    </footer>
+
+    <style>
+        .contact-page {
+            padding: 4rem 0;
+        }
+        
+        .contact-page h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            text-align: center;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+        
+        .page-description {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 3rem;
+            color: var(--text-light);
+            font-size: 1.1rem;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .contact-form-container h2,
+        .contact-info h2 {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-dark);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .contact-form {
+            background: white;
+            padding: 2rem;
+            border-radius: 2px;
+            box-shadow: var(--card-shadow);
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+        
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 2px;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--burgundy);
+        }
+        
+        .contact-info {
+            background: white;
+            padding: 2rem;
+            border-radius: 2px;
+            box-shadow: var(--card-shadow);
+        }
+        
+        .info-item {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            align-items: flex-start;
+        }
+        
+        .info-item i {
+            font-size: 1.5rem;
+            color: var(--burgundy);
+            margin-top: 0.3rem;
+        }
+        
+        .info-item h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.3rem;
+            color: var(--text-dark);
+        }
+        
+        .info-item a {
+            color: var(--burgundy);
+            text-decoration: none;
+        }
+        
+        .info-item a:hover {
+            text-decoration: underline;
+        }
+        
+        .form-message {
+            margin-top: 1rem;
+            padding: 1rem;
+            border-radius: 2px;
+            display: none;
+        }
+        
+        .form-message.success {
+            background: rgba(76, 175, 80, 0.1);
+            color: #2e7d32;
+            display: block;
+        }
+        
+        .form-message.error {
+            background: rgba(244, 67, 54, 0.1);
+            color: #d32f2f;
+            display: block;
+        }
+        
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
+    <script src="../auth.js"></script>
+    <script src="../script.js"></script>
+    <script src="../form-handler.js"></script>
+</body>
+</html>

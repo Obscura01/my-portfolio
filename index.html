@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalantarov | Разработка и дизайн</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Kalantarov</a>
+            <div class="nav-links">
+                <a href="index.html" class="active">Главная</a>
+                <a href="pages/services.html">Услуги</a>
+                <a href="pages/about.html">Обо мне</a>
+                <a href="pages/contact.html">Контакты</a>
+            </div>
+            <button id="authButton" class="auth-btn">Войти</button>
+            <div class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Герой-секция -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Артем Калантаров</h1>
+                <p class="subtitle">Разработчик полного цикла & 3D-художник</p>
+                <p class="description">Создаю цифровые продукты от концепции до реализации. Специализируюсь на Unreal Engine 5, iOS разработке, 3D моделировании и анимации.</p>
+                <a href="pages/contact.html" class="btn-primary">Начать проект</a>
+            </div>
+            <div class="hero-accent">
+                <div class="year">2024</div>
+                <div class="vertical-line"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Быстрый просмотр услуг -->
+    <section class="preview-services">
+        <div class="container">
+            <h2>Ключевые направления</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-gamepad"></i>
+                    <h3>Unreal Engine 5</h3>
+                </div>
+                <div class="service-card">
+                    <i class="fab fa-apple"></i>
+                    <h3>iOS разработка</h3>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-cube"></i>
+                    <h3>3D моделирование</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Kalantarov. Все права защищены.</p>
+            <p>Работаю с любовью к деталям</p>
+        </div>
+    </footer>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+    <script src="auth.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
